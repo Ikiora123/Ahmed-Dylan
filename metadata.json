@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Aventurier de la Foi",
+  "description": "Une application de gamification chrétienne pour fortifier sa foi à travers des défis quotidiens, une bible intégrée et des quêtes extrêmes inspirées des héros bibliques.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

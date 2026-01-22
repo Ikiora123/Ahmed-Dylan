@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventurier de la Foi | SYSTEM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --system-blue: #00e5ff;
+            --system-bg: #0a0a0c;
+            --system-panel: #16181d;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--system-bg);
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        .font-system {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .font-serif-holy {
+            font-family: 'Cinzel', serif;
+        }
+        .glow-blue {
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+        }
+        .glow-text {
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.6);
+        }
+        .system-border {
+            border: 1px solid rgba(0, 229, 255, 0.2);
+        }
+        .system-bg-glass {
+            background: rgba(22, 24, 29, 0.9);
+            backdrop-filter: blur(12px);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00e5ff;
+            border-radius: 10px;
+        }
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+        .scanline-effect::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 2px;
+            background: rgba(0, 229, 255, 0.1);
+            animation: scanline 4s linear infinite;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+</head>
+<body class="bg-[#0a0a0c] text-slate-200">
+    <div id="root"></div>
+</body>
+</html>
